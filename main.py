@@ -18,7 +18,7 @@ pickles, and the payoff lands in the final words: 'just visiting'
 is winning, which accuses the opener of coming only to stare.
 """
 
-import os
+import os  # stdlib only: the entry runs offline
 
 LINE = (
     "Fourth time at 2 AM, same cheese, same cold glow \u2014 "
@@ -27,7 +27,7 @@ LINE = (
 
 
 def main() -> None:
-    """Write the line to /output/entry.txt (UTF-8, one sentence)."""
+    """Write the line to /output/entry.txt (UTF-8, one sentence, 111 chars)."""
     output_dir = "/output"
     try:
         os.makedirs(output_dir, exist_ok=True)
